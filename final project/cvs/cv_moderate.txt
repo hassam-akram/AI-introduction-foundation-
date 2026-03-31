@@ -1,0 +1,14 @@
+Name: Ahmed Ali
+Email: ali.ahmed@example.com
+Phone: +92 555-987-6543
+
+Summary: Full-stack developer with 4 years of experience, focusing on frontend and some backend. Eager to deepen backend expertise.
+
+Skills: JavaScript, React, Node.js, Express, MongoDB, basic Python, Git, REST APIs
+
+Experience:
+- Full Stack Developer, Webify (2020–present): Built responsive frontends with React and simple backend APIs with Node.js. Collaborated on database design.
+- Junior Developer, Local Agency (2018–2020): Assisted in WordPress and PHP projects.
+
+Education: B.Sc. in Information Technology, University of Narowal (2018)
+Current Role: Full Stack Developer

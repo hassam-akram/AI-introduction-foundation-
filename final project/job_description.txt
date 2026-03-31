@@ -1,0 +1,11 @@
+Job Title: Senior Software Engineer
+
+We are looking for an experienced Senior Software Engineer to join our backend team. The ideal candidate has:
+
+- 5+ years of experience in backend development with Python and/or Java.
+- Strong knowledge of REST APIs, microservices architecture, and cloud platforms (AWS/GCP).
+- Experience with databases (PostgreSQL, MongoDB) and caching (Redis).
+- Familiarity with CI/CD pipelines and containerization (Docker, Kubernetes).
+- Excellent problem-solving skills and ability to work in a fast-paced environment.
+
+Bonus: Experience with machine learning or data pipelines.

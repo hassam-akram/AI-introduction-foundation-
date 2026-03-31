@@ -1,0 +1,14 @@
+Name: Jabir
+Email: jabir@example.com
+Phone: +92 555-222-3333
+
+Summary: Entry-level developer with 1 year of internship experience. Strong interest in frontend technologies.
+
+Skills: HTML, CSS, JavaScript, React, basic Python, Git
+
+Experience:
+- Frontend Intern, StartupX (2023): Assisted in building UI components with React.
+- Personal projects: Built a portfolio website and a to-do app.
+
+Education: B.A. in Graphic Design, Art Institute (2022)
+Current Role: Junior Frontend Developer (freelance)

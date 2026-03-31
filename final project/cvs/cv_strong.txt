@@ -1,0 +1,14 @@
+Name: Rameez Ali
+Email: rameez@example.com
+Phone: +92 555-123-4567
+
+Summary: Senior Software Engineer with 7 years of experience in backend systems, cloud infrastructure, and microservices. Passionate about building scalable solutions.
+
+Skills: Python, Java, AWS, Docker, Kubernetes, PostgreSQL, MongoDB, Redis, REST APIs, CI/CD (GitHub Actions), Microservices
+
+Experience:
+- Senior Backend Engineer, TechCorp (2021–present): Led migration of monolith to microservices using Docker and Kubernetes. Designed RESTful APIs with Python FastAPI. Reduced response time by 30%.
+- Software Engineer, StartUp Inc (2017–2021): Developed Java-based backend services for e-commerce platform. Integrated with PostgreSQL and Redis.
+
+Education: M.Sc. in Computer Science, UET Lahore (2017)
+Current Role: Senior Backend Engineer

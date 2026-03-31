@@ -1,0 +1,24 @@
+Strategy,Response,Prompt Tokens,Completion Tokens,Total Tokens,Timestamp
+Zero-Shot,"Pakistan's IT exports have reached a record $3 billion, a 30% increase from last year, with significant contributions from freelancers. The government has introduced incentives such as tax breaks and free coding bootcamps to support the industry. Experts predict that IT exports could reach $10 billion by 2030 if growth continues, but challenges like power shortages, brain drain, and outdated university curricula need to be addressed.",175,86,261,2026-03-30 19:21:59
+Few-Shot,"Pakistan's IT exports have reached a record $3 billion, a 30% increase from last year, driven by freelancers and supported by government incentives. The industry is expected to grow, with a potential $10 billion target by 2030, but faces challenges like power shortages and brain drain.",263,61,324,2026-03-30 19:21:59
+Role-Prompted,"Pakistan's IT exports have surpassed $3 billion for the first time, representing a 30% increase from the previous year. The growth is attributed in part to freelancers utilizing platforms such as Upwork and Fiverr, with the government introducing new incentives to further support the industry. The IT sector is projected to potentially reach $10 billion in exports by 2030, although challenges including power shortages and brain drain must be addressed to sustain this growth.",207,92,299,2026-03-30 19:22:00
+Constrained-Format,"* Growing IT exports rapidly
+* Increasing freelancer jobs
+* Expanding internet services",234,17,251,2026-03-30 19:22:00
+Chain-of-Thought,"**Step 1: Identify the main topic of the article**
+The main topic of the article is the growth of Pakistan's IT exports and the factors contributing to this growth.
+
+**Step 2: List the key facts mentioned**
+- Pakistan's IT exports have exceeded $3 billion for the first time.
+- There was a 30% increase in IT exports compared to last year.
+- Freelancers, especially those on platforms like Upwork and Fiverr, have contributed significantly to this growth.
+- The government has introduced new incentives, including tax breaks for IT companies, free coding bootcamps, and improved internet infrastructure.
+- Industry experts predict that Pakistan could reach $10 billion in IT exports by 2030 if the current growth trend continues.
+
+**Step 3: Note any challenges or concerns raised**
+- Power shortages are a significant challenge.
+- Brain drain is another concern affecting the IT sector.
+- The need for better university curricula that align with industry demands is highlighted as a necessary improvement.
+
+**Step 4: Write a final summary combining all key points**
+Pakistan has achieved a historic milestone with its IT exports surpassing $3 billion, driven by a 30% increase from last year. Freelancers, particularly those utilizing platforms like Upwork and Fiverr, have played a substantial role in this growth. The government has responded with incentives such as tax breaks, free coding bootcamps in rural areas, and enhanced internet infrastructure to further boost the sector. While industry experts",229,300,529,2026-03-30 19:22:02
